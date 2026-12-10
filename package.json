@@ -1,0 +1,7 @@
+{
+  "name": "opencode-copilot-acp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Use the signed-in GitHub Copilot CLI as an OpenCode model via ACP."
+}
